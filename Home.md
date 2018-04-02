@@ -19,5 +19,5 @@ R
 
 to start R and install XML library with this command:
 
-install.packages("XML")
+R CMD BATCH /users/mustafa_alpay/Desktop/html2R.R
 
