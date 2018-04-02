@@ -1,0 +1,20 @@
+Welcome to the Get_HTML_Table_with_R wiki!
+
+This is a simple repository to demonstrate how you can extract data from a HTML page.
+
+The HTML table is something like this:
+
+[Sample HTML Table](https://drive.google.com/file/d/13p-Uy9XQzvziu16KZBJf51UE2u7aa-SL/view?usp=sharing)
+
+If you are using a MAC just like me, you can install R easily from terminal simply by:
+
+brew tap homebrew/science
+brew install r
+
+or download installer package from https://www.r-project.org/
+
+After installation on the terminal again type
+
+R
+
+to start R and  
